@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">	
+<head>
+  <meta charset="UTF-8">
+  <title>Заявка на консультацию</title>
+  <link rel="stylesheet"href="style.css">
+</head>
+<body>
+  <div class= "container">	
+   <h1><div style="color: blue;">Запиcь на консультацию</div></h1>
+    <form id="leadForm">
+    <label for="name"><div style="color: green;">Ваше имя:</div></label>
+	 <input type="text" id="name" name="name" placeholder="Герман Арутюнян" required>
+	 <label for="age"><div style="color: brown;">Возраст:</div></label>
+	 <input type="number" id="age" name="age min="20" max="100">
+	 <label for= "email"><div style="color: red;">Email</div></label>
+	 <input type="email" id="email" name="email" required>
+	<label for="phone"><div style="color: grey">Телефон</div></label>
+	 <input type="tel" id="phone" name="phone pattern="[0-9] {11}"
+			placeholder="+7 (962) 127-65-97">
+	<label for="date"><div style="color: black;">Дата консультации:</div></label>
+	 <input type="date" id="date" name="date">		
+      <button type="sumbit"><div style="color: yellow">Отправить заявку</div></button>
+      <p id="status"></p>
+   </form>
+ </div>
+ <script src="script.js"></script>
+</body>
+</html>
+
